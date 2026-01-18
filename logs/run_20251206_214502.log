@@ -1,0 +1,17 @@
+2025-12-06 21:45:02,407 - INFO - Logging started. Saving to logs/run_20251206_214502.log
+2025-12-06 21:45:02,407 - INFO - Using device: mps
+2025-12-06 21:45:02,407 - INFO - Loading data...
+2025-12-06 21:45:02,422 - INFO - Vocabulary Size: 312
+2025-12-06 21:45:02,422 - INFO - Characters: 	
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡£¥¬°±²³·½¿ÉÖ×ßàáãæçèéêìíñóôö÷ùûüōǎǐǔəɪɹˈ˚͡πचछयुे्‎–—―‘’“”•…⁄⁴⁵⁷⁻₂€℃→⇒−√∞∧∨∪≠⋅▸★☠♭✔❤、。いおかがきくこしすただちっつでなにのはまもりをん一下不个为今他以们但何作你優元准前去友可名吧在坚夕外多夜女好存它师師強形彼思性懈我持探教文斗无日曾朋正気水永海滩由白的确秀私空经老自色花苦英行见让议远采量長難雨面食기보장️，？🌃🌏🏻🏼🐈🐮👇👠💃💚🕺😀😆😈😎🤩
+2025-12-06 21:45:02,528 - INFO - Training data size: 1632783
+2025-12-06 21:45:02,528 - INFO - Validation data size: 181421
+2025-12-06 21:45:02,528 - INFO - Initializing model...
+2025-12-06 21:45:02,670 - INFO - Model Parameters: 4.96M
+2025-12-06 21:45:02,670 - WARNING - Parameter count is outside the approximate 1M target! Adjust N_EMBD or N_LAYER.
+2025-12-06 21:45:03,237 - INFO - Starting training...
+2025-12-06 21:45:29,956 - INFO - step 0: train loss 5.7767, val loss 5.7809
+2025-12-06 21:47:16,938 - INFO - step 300: train loss 2.2453, val loss 2.2507
+2025-12-06 21:49:05,724 - INFO - step 600: train loss 1.7773, val loss 1.8598
+2025-12-06 21:50:53,368 - INFO - step 900: train loss 1.4853, val loss 1.5720
+2025-12-06 21:52:41,148 - INFO - step 1200: train loss 1.3256, val loss 1.4299

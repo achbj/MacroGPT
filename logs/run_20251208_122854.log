@@ -1,0 +1,36 @@
+2025-12-08 12:28:54,305 - INFO - Logging started. Saving to logs/run_20251208_122854.log
+2025-12-08 12:28:54,305 - INFO - Using device: mps
+2025-12-08 12:28:54,305 - INFO - Loading data...
+2025-12-08 12:28:54,593 - INFO - Vocabulary Size: 106
+2025-12-08 12:28:54,593 - INFO - Characters: 	
+ !"$&'()*+,-./0123456789:;<>?ABCDEFGHIJKLMNOPQRSTUVWXYZ_`abcdefghijklmnopqrstuvwxyz| ¡¦©«±³´»ÂÃâœŠ˜“”‰€™
+2025-12-08 12:28:59,218 - INFO - Training data size: 40776347
+2025-12-08 12:28:59,218 - INFO - Validation data size: 4530706
+2025-12-08 12:28:59,219 - INFO - Initializing model...
+2025-12-08 12:28:59,462 - INFO - Model Parameters: 8.19M
+2025-12-08 12:28:59,462 - WARNING - Parameter count is outside the approximate 1M target! Adjust N_EMBD or N_LAYER.
+2025-12-08 12:29:00,173 - INFO - Starting training...
+2025-12-08 12:31:15,114 - INFO - step 0: train loss 4.5374, val loss 4.5376
+2025-12-08 12:31:15,448 - INFO - Checkpoint saved at step 0
+2025-12-08 12:46:32,717 - INFO - step 500: train loss 1.8593, val loss 1.8698
+2025-12-08 12:46:33,545 - INFO - Checkpoint saved at step 500
+2025-12-08 13:01:48,027 - INFO - step 1000: train loss 1.1242, val loss 1.1331
+2025-12-08 13:01:48,278 - INFO - Checkpoint saved at step 1000
+2025-12-08 13:16:29,021 - INFO - step 1500: train loss 0.9606, val loss 0.9725
+2025-12-08 13:16:29,272 - INFO - Checkpoint saved at step 1500
+2025-12-08 13:31:11,422 - INFO - step 2000: train loss 0.8777, val loss 0.8937
+2025-12-08 13:31:11,648 - INFO - Checkpoint saved at step 2000
+2025-12-08 13:45:52,636 - INFO - step 2500: train loss 0.8244, val loss 0.8347
+2025-12-08 13:45:52,866 - INFO - Checkpoint saved at step 2500
+2025-12-08 14:00:36,000 - INFO - step 3000: train loss 0.7776, val loss 0.7904
+2025-12-08 14:00:36,198 - INFO - Checkpoint saved at step 3000
+2025-12-08 14:15:18,056 - INFO - step 3500: train loss 0.7492, val loss 0.7601
+2025-12-08 14:15:18,284 - INFO - Checkpoint saved at step 3500
+2025-12-08 14:30:00,055 - INFO - step 4000: train loss 0.7259, val loss 0.7359
+2025-12-08 14:30:00,270 - INFO - Checkpoint saved at step 4000
+2025-12-08 14:44:41,722 - INFO - step 4500: train loss 0.7092, val loss 0.7187
+2025-12-08 14:44:41,954 - INFO - Checkpoint saved at step 4500
+2025-12-08 14:59:23,715 - INFO - step 4999: train loss 0.6938, val loss 0.7084
+2025-12-08 14:59:23,993 - INFO - Checkpoint saved at step 4999
+2025-12-08 14:59:25,991 - INFO - Training complete.
+2025-12-08 14:59:26,219 - INFO - Model saved to data/ckpt.pt

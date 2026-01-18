@@ -1,0 +1,24 @@
+2025-12-06 21:03:51,174 - INFO - Logging started. Saving to logs/run_20251206_210351.log
+2025-12-06 21:03:51,174 - INFO - Using device: mps
+2025-12-06 21:03:51,174 - INFO - Loading data...
+2025-12-06 21:03:51,206 - INFO - Vocabulary Size: 346
+2025-12-06 21:03:51,206 - INFO - Characters: 	
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡£¥¬­°±²³·½¿ÅÉÖ×ßàáãæçèéêëìíñóôö÷øùûüōǎǐǔəɪɹˈ˚͡Δθπचछयुे्‎–—―‘’“”•…⁄⁴⁵⁷⁻₂€℃℉←→⇒∃−√∞∧∨∪≠⋅═║╔╗╚╝╠╣╦╩╬█▸★☠♭✔❤⭐、。あいおかがきくこしすただちっつでなにのはまもりをん一下不个为人今他以们但何作你優元光准前去友可名吧在坚夕外多夜女好存它师師強形彼思性懈我持探教文斗无日是曾朋正気水永海滩生由白的确秀私空经老自色花苦英行见让议远采量長難雨面食기보장️，？🌃🌏🍴🎉🏻🏼🐈🐮👇👌👠💃💚💯🕺😀😆😈😎🤔🤗🤩🥘
+2025-12-06 21:03:51,416 - INFO - Training data size: 3401571
+2025-12-06 21:03:51,416 - INFO - Validation data size: 377953
+2025-12-06 21:03:51,416 - INFO - Initializing model...
+2025-12-06 21:03:51,523 - INFO - Model Parameters: 1.29M
+2025-12-06 21:03:52,130 - INFO - Starting training...
+2025-12-06 21:03:59,551 - INFO - step 0: train loss 5.8244, val loss 5.8255
+2025-12-06 21:04:24,068 - INFO - step 300: train loss 2.4123, val loss 2.4182
+2025-12-06 21:04:45,875 - INFO - step 600: train loss 2.0731, val loss 2.0918
+2025-12-06 21:05:07,586 - INFO - step 900: train loss 1.7978, val loss 1.8169
+2025-12-06 21:05:29,424 - INFO - step 1200: train loss 1.6589, val loss 1.6706
+2025-12-06 21:05:51,211 - INFO - step 1500: train loss 1.5377, val loss 1.5636
+2025-12-06 21:06:13,361 - INFO - step 1800: train loss 1.4776, val loss 1.4931
+2025-12-06 21:06:35,184 - INFO - step 2100: train loss 1.4285, val loss 1.4517
+2025-12-06 21:06:57,019 - INFO - step 2400: train loss 1.3794, val loss 1.4042
+2025-12-06 21:07:19,072 - INFO - step 2700: train loss 1.3542, val loss 1.3748
+2025-12-06 21:07:40,818 - INFO - step 2999: train loss 1.3280, val loss 1.3542
+2025-12-06 21:07:41,012 - INFO - Training complete.
+2025-12-06 21:07:41,137 - INFO - Model saved to data/ckpt.pt

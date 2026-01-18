@@ -1,0 +1,24 @@
+2025-12-06 20:47:02,986 - INFO - Logging started. Saving to logs/run_20251206_204702.log
+2025-12-06 20:47:02,986 - INFO - Using device: mps
+2025-12-06 20:47:02,986 - INFO - Loading data...
+2025-12-06 20:47:02,992 - INFO - Vocabulary Size: 65
+2025-12-06 20:47:02,992 - INFO - Characters: 
+ !$&',-.3:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
+2025-12-06 20:47:03,064 - INFO - Training data size: 1004319
+2025-12-06 20:47:03,064 - INFO - Validation data size: 111592
+2025-12-06 20:47:03,065 - INFO - Initializing model...
+2025-12-06 20:47:03,188 - INFO - Model Parameters: 1.22M
+2025-12-06 20:47:04,124 - INFO - Starting training...
+2025-12-06 20:47:11,132 - INFO - step 0: train loss 4.2880, val loss 4.2890
+2025-12-06 20:47:34,401 - INFO - step 300: train loss 2.4091, val loss 2.4118
+2025-12-06 20:47:54,888 - INFO - step 600: train loss 2.1496, val loss 2.1822
+2025-12-06 20:48:16,047 - INFO - step 900: train loss 1.9000, val loss 1.9954
+2025-12-06 20:48:37,514 - INFO - step 1200: train loss 1.7270, val loss 1.8772
+2025-12-06 20:48:58,906 - INFO - step 1500: train loss 1.6277, val loss 1.7999
+2025-12-06 20:49:20,406 - INFO - step 1800: train loss 1.5623, val loss 1.7408
+2025-12-06 20:49:41,123 - INFO - step 2100: train loss 1.5133, val loss 1.6885
+2025-12-06 20:50:01,315 - INFO - step 2400: train loss 1.4814, val loss 1.6711
+2025-12-06 20:50:21,959 - INFO - step 2700: train loss 1.4462, val loss 1.6447
+2025-12-06 20:50:42,991 - INFO - step 2999: train loss 1.4268, val loss 1.6339
+2025-12-06 20:50:43,044 - INFO - Training complete.
+2025-12-06 20:50:43,160 - INFO - Model saved to data/ckpt.pt
